@@ -1,6 +1,6 @@
 <!-- ============ 🌊 MẶT NƯỚC ============ -->
 <p align="center">
-  <img src="./assets/ocean-header.svg" width="100%" alt="Fishyu ocean header"/>
+  <img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/ocean-header.svg" width="100%" alt="Fishyu ocean header"/>
 </p>
 
 <p align="center">
@@ -101,5 +101,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/ocean-footer.svg" width="100%" alt="footer"/>
+  <img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/ocean-footer.svg" width="100%" alt="footer"/>
 </p>
