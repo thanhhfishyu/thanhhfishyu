@@ -3,16 +3,16 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=8FD3E8&center=true&vCenter=true&width=620&lines=%24%20cat%20about.txt;Sinh%20vi%C3%AAn%20An%20to%C3%A0n%20th%C3%B4ng%20tin%20%40%20PTIT;GDGoC%20PTIT%20%C2%B7%20TeamSailfish;Th%C3%ADch%20bi%E1%BA%BFn%20vi%E1%BB%87c%20l%E1%BA%B7p%20l%E1%BA%A1i%20th%C3%A0nh%20app" alt="about"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=8FD3E8&center=true&vCenter=true&width=620&lines=%24%20cat%20about.txt;Information%20Security%20student%20%40%20PTIT;GDGoC%20PTIT%20%C2%B7%20TeamSailfish;a%20shiny%20fish%20that%20turns%20chores%20into%20apps" alt="about"/>
 </p>
 
 ```
 ~/about
 ├── name     : Vu Tat Thanh (fishyu)
-├── study    : An toàn thông tin @ PTIT
+├── study    : Information Security @ PTIT
 ├── crew     : GDGoC PTIT · TeamSailfish
 ├── building : AI agent · AI video · Android · Web
-└── motto    : việc gì lặp lại hai lần thì viết app cho nó
+└── motto    : a shiny fish swimming upstream, turning every chore into an app
 ```
 
 <img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/reef-divider.svg" width="100%"/>
@@ -26,16 +26,17 @@
   <a href="https://github.com/thanhhfishyu/FishyuNoteblock"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thanhhfishyu&repo=FishyuNoteblock&theme=ocean_dark&hide_border=true&bg_color=0A1628&title_color=8FD3E8&icon_color=F4A261&text_color=CAF0F8"/></a>
 </p>
 
-| project | là gì | stack |
+| project | what it does | stack |
 |---|---|---|
-| [Sailfish Classroom](https://github.com/TeamSailfish/Sailfish-Classroom) | Làm cùng TeamSailfish. Học sinh ảo bằng AI để gia sư luyện dạy | Python, FastAPI |
-| [Fishyu Hoshi](https://github.com/thanhhfishyu/Fishyu-Hoshi) | Trợ lý trên Windows: làm việc trên màn hình, trình duyệt ngầm, file | Python, PySide6, Playwright |
-| [Fishyu Translate](https://github.com/thanhhfishyu/Fishyu-Translate) | Dịch chữ Trung/Nhật trên màn hình, viết đè bản dịch đúng chỗ | Kotlin, Python |
-| [FishyuNoteblock](https://github.com/thanhhfishyu/FishyuNoteblock) | MIDI thành mạch note block Minecraft, xem trước 3D | JavaScript, Three.js |
-| [FLazy](https://github.com/thanhhfishyu/FLazy) | Tự lật trang và OCR cả cuốn sách trên Android | Kotlin |
-| [Fishyu Battle](https://github.com/thanhhfishyu/Fishyu-Battle) | Giả lập đại chiến khắc hệ: Kéo Búa Bao, 18 hệ Pokémon | JavaScript |
+| [Sailfish Classroom](https://github.com/TeamSailfish/Sailfish-Classroom) | Built with TeamSailfish. AI virtual students that help tutors practice teaching | Python, FastAPI |
+| [Fishyu Hoshi](https://github.com/thanhhfishyu/Fishyu-Hoshi) | Windows desktop assistant that works on your screen, in a background browser and on files | Python, PySide6, Playwright |
+| [Fishyu Translate](https://github.com/thanhhfishyu/Fishyu-Translate) | Translates Chinese/Japanese on screen and overlays the translation in place | Kotlin, Python |
+| [FishyuNoteblock](https://github.com/thanhhfishyu/FishyuNoteblock) | Turns MIDI into Minecraft note block circuits, with a 3D preview | JavaScript, Three.js |
+| [Fishyu Sche](https://github.com/thanhhfishyu/Fishyu-Sche) | Student planner for Android: scans your timetable, lets AI fit tasks into free slots, drag to adjust | Kotlin, Jetpack Compose |
+| [FLazy](https://github.com/thanhhfishyu/FLazy) | Flips pages and OCRs a whole book on Android | Kotlin |
+| [Fishyu Battle](https://github.com/thanhhfishyu/Fishyu-Battle) | Type-advantage battle simulator: rock-paper-scissors and all 18 Pokémon types | JavaScript |
 
-<sub>đang lặn: Dating PTIT (NestJS, React, Redis), SmartScheduler (Jetpack Compose), bộ app làm video Fishyu Vid / Ex / Nihao</sub>
+<sub>still in the deep: Dating PTIT (NestJS, React, Redis) and the Fishyu Vid / Ex / Nihao AI video toolkit</sub>
 
 <img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/reef-divider.svg" width="100%"/>
 
