@@ -12,7 +12,7 @@
 ├── study    : Information Security @ PTIT
 ├── crew     : GDGoC PTIT · TeamSailfish
 ├── building : AI agent · AI video · Android · Web
-└── motto    : a shiny fish swimming upstream, turning every chore into an app
+└── motto    : small fish, big ocean, too many chores to do by hand
 ```
 
 <img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/reef-divider.svg" width="100%"/>
