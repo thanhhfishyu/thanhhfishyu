@@ -97,22 +97,53 @@ def own_repos():
     return [r for r in api(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner") if not r["fork"]]
 
 
+def rank_of(commits, prs, issues, reviews, stars, followers):
+    """Công thức rank của github-readme-stats: trung vị và trọng số từng chỉ số, ra phần trăm xếp hạng."""
+    exp_cdf = lambda x: 1 - 2 ** -x
+    log_cdf = lambda x: x / (1 + x)
+    parts = [
+        (2, exp_cdf(commits / 250)), (3, exp_cdf(prs / 50)), (1, exp_cdf(issues / 25)),
+        (1, exp_cdf(reviews / 2)), (4, log_cdf(stars / 50)), (1, log_cdf(followers / 10)),
+    ]
+    rank = 1 - sum(w * v for w, v in parts) / sum(w for w, _ in parts)
+    pct = rank * 100
+    for t, lv in zip([1, 12.5, 25, 37.5, 50, 62.5, 75, 87.5, 100], ["S", "A+", "A", "A-", "B+", "B", "B-", "C+", "C"]):
+        if pct <= t:
+            return lv, pct
+    return "C", pct
+
+
 def stats_card(repos):
     stars = sum(r["stargazers_count"] for r in repos)
-    rows = [("public repos", len(repos)), ("stars earned", stars)]
+    commits = prs = issues = reviews = followers = 0
     if TOKEN:
-        q = """query($u:String!){user(login:$u){contributionsCollection{totalCommitContributions restrictedContributionsCount}
-               pullRequests{totalCount} followers{totalCount}}}"""
+        q = """query($u:String!){user(login:$u){
+                 contributionsCollection{totalCommitContributions restrictedContributionsCount totalPullRequestReviewContributions}
+                 pullRequests{totalCount} issues{totalCount} followers{totalCount}}}"""
         u = api("https://api.github.com/graphql", {"query": q, "variables": {"u": USER}})["data"]["user"]
         c = u["contributionsCollection"]
-        rows = [("commits (this year)", c["totalCommitContributions"] + c["restrictedContributionsCount"]),
-                ("pull requests", u["pullRequests"]["totalCount"])] + rows + [("followers", u["followers"]["totalCount"])]
+        commits = c["totalCommitContributions"] + c["restrictedContributionsCount"]
+        prs, issues = u["pullRequests"]["totalCount"], u["issues"]["totalCount"]
+        reviews, followers = c["totalPullRequestReviewContributions"], u["followers"]["totalCount"]
+    rows = [("commits (this year)", commits), ("pull requests", prs), ("issues", issues),
+            ("stars earned", stars), ("public repos", len(repos))]
+    level, pct = rank_of(commits, prs, issues, reviews, stars, followers)
+
     body = [fish(16, 17), f'<text x="44" y="30" style="{FONT};font-size:15px;font-weight:700" fill="{TITLE}">~/stats</text>']
     for i, (k, v) in enumerate(rows):
         y = 60 + i * 22
         body.append(f'<text x="20" y="{y}" style="{FONT};font-size:13px" fill="{TEXT}">{k}</text>')
-        body.append(f'<text x="330" y="{y}" text-anchor="end" style="{FONT};font-size:13px;font-weight:700" fill="{CORAL}">{v}</text>')
-    return frame(350, 60 + len(rows) * 22, "".join(body))
+        body.append(f'<text x="290" y="{y}" text-anchor="end" style="{FONT};font-size:13px;font-weight:700" fill="{CORAL}">{v}</text>')
+    # Vòng rank: phần tô màu = phần trăm người bạn vượt qua.
+    cx, cy, r = 385, 88, 40
+    circ = 2 * 3.14159 * r
+    done = circ * (100 - pct) / 100
+    body.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{EDGE}" stroke-width="7"/>')
+    body.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{CORAL}" stroke-width="7" '
+                f'stroke-dasharray="{done:.1f} {circ:.1f}" transform="rotate(-90 {cx} {cy})"/>')
+    body.append(f'<text x="{cx}" y="{cy+9}" text-anchor="middle" style="{FONT};font-size:26px;font-weight:700" fill="{TEXT}">{level}</text>')
+    body.append(f'<text x="{cx}" y="{cy+r+22}" text-anchor="middle" style="{FONT};font-size:11px" fill="{DIM}">top {pct:.0f}%</text>')
+    return frame(460, 60 + len(rows) * 22, "".join(body))
 
 
 def langs_card(repos):
