@@ -20,10 +20,12 @@
 ### ~/projects
 
 <p align="center">
-  <a href="https://github.com/TeamSailfish/Sailfish-Classroom"><img src="https://github-readme-stats.vercel.app/api/pin/?username=TeamSailfish&repo=Sailfish-Classroom&theme=ocean_dark&hide_border=true&bg_color=0A1628&title_color=8FD3E8&icon_color=F4A261&text_color=CAF0F8"/></a>
-  <a href="https://github.com/thanhhfishyu/Fishyu-Hoshi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thanhhfishyu&repo=Fishyu-Hoshi&theme=ocean_dark&hide_border=true&bg_color=0A1628&title_color=8FD3E8&icon_color=F4A261&text_color=CAF0F8"/></a>
-  <a href="https://github.com/thanhhfishyu/Fishyu-Translate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thanhhfishyu&repo=Fishyu-Translate&theme=ocean_dark&hide_border=true&bg_color=0A1628&title_color=8FD3E8&icon_color=F4A261&text_color=CAF0F8"/></a>
-  <a href="https://github.com/thanhhfishyu/FishyuNoteblock"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thanhhfishyu&repo=FishyuNoteblock&theme=ocean_dark&hide_border=true&bg_color=0A1628&title_color=8FD3E8&icon_color=F4A261&text_color=CAF0F8"/></a>
+  <a href="https://github.com/TeamSailfish/Sailfish-Classroom"><img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/cards/pin-Sailfish-Classroom.svg" width="49%"/></a>
+  <a href="https://github.com/thanhhfishyu/Fishyu-Hoshi"><img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/cards/pin-Fishyu-Hoshi.svg" width="49%"/></a>
+  <a href="https://github.com/thanhhfishyu/Fishyu-Sche"><img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/cards/pin-Fishyu-Sche.svg" width="49%"/></a>
+  <a href="https://github.com/thanhhfishyu/Fishyu-Translate"><img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/cards/pin-Fishyu-Translate.svg" width="49%"/></a>
+  <a href="https://github.com/thanhhfishyu/FishyuNoteblock"><img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/cards/pin-FishyuNoteblock.svg" width="49%"/></a>
+  <a href="https://github.com/thanhhfishyu/FLazy"><img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/cards/pin-FLazy.svg" width="49%"/></a>
 </p>
 
 | project | what it does | stack |
@@ -51,8 +53,8 @@
 ### ~/stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thanhhfishyu&show_icons=true&count_private=true&theme=ocean_dark&hide_border=true&bg_color=0A1628&title_color=8FD3E8&icon_color=F4A261&text_color=CAF0F8"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanhhfishyu&layout=compact&langs_count=8&theme=ocean_dark&hide_border=true&bg_color=0A1628&title_color=8FD3E8&icon_color=F4A261&text_color=CAF0F8"/>
+  <img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/cards/stats.svg" height="170"/>
+  <img src="https://raw.githubusercontent.com/thanhhfishyu/thanhhfishyu/main/assets/cards/langs.svg" height="170"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=thanhhfishyu&hide_border=true&background=0A1628&ring=F4A261&fire=E86A92&currStreakNum=E8F6FA&sideNums=E8F6FA&currStreakLabel=8FD3E8&sideLabels=8FD3E8&dates=5C7A99&stroke=1B4F8A"/>
